@@ -37,6 +37,7 @@ let
           (filter (n: !isReserved n)
             (attrNames nurAttrs))));
 
+in
 rec {
   buildPkgs = filter isBuildable nurPkgs;
   cachePkgs = filter isCacheable buildPkgs;
